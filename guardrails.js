@@ -4,7 +4,7 @@ const client = new OpenAI({ baseURL: "http://localhost:11434/v1", apiKey: "ollam
 // --- Input checkpoint: a tiny, tool-less "security guard" model call ---
 export async function isInjection(text) {
   const res = await client.chat.completions.create({
-    model: "qwen3:8b",
+    model: "qwen3:1.7b",
     messages: [{
       role: "user",
       content:
